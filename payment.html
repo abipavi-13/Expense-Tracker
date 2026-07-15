@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Payment</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="page-container">
+
+
+<div class="payment-card">
+
+
+<h1>
+💳 PAYMENT
+</h1>
+
+
+
+<div class="qr-animation">
+
+
+<div class="scan-line"></div>
+
+
+<div class="qr-box">
+
+
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=SmartMartPayment">
+
+
+</div>
+
+
+</div>
+
+
+
+<h2>
+Scan QR To Pay 📲
+</h2>
+
+
+
+<p>
+Secure Smart Mart Payment 🔒
+</p>
+
+
+
+
+<button class="action-btn" onclick="payNow()">
+
+PAY NOW 🚀
+
+</button>
+
+
+
+<p id="payment-msg"></p>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+<script>
+
+
+function payNow(){
+
+
+document.getElementById("payment-msg").innerHTML =
+"⏳ Processing Payment...";
+
+
+document.body.classList.add("fade");
+
+
+
+setTimeout(()=>{
+
+
+window.location="otp.html";
+
+
+},1000);
+
+
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>

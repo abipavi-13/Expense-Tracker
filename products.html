@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Products</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="box">
+
+
+<h1>📦 Product Management</h1>
+
+
+<input type="text" placeholder="Product Name">
+
+
+<input type="number" placeholder="Price">
+
+
+<input type="number" placeholder="Quantity">
+
+
+<button onclick="addProduct()">
+Add Product
+</button>
+
+
+<br>
+
+
+<button onclick="location.href='dashboard.html'">
+⬅ Back
+</button>
+
+
+<p id="msg"></p>
+
+
+</div>
+
+
+<script>
+
+function addProduct(){
+
+document.getElementById("msg").innerHTML=
+"Product Added Successfully ✅";
+
+}
+
+</script>
+
+
+</body>
+
+</html>

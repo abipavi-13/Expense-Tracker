@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Billing System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="page-container">
+
+
+<div class="main-card">
+
+
+<div class="billing-icon">
+🛒
+</div>
+
+
+<h1>
+BILLING
+</h1>
+
+
+<p>
+Enter Customer Details
+</p>
+
+
+
+<div class="input-area">
+
+
+<input 
+type="text"
+placeholder="👤 Customer Name">
+
+
+
+<input 
+type="email"
+placeholder="📧 Email Address">
+
+
+
+<input 
+type="number"
+placeholder="📱 Mobile Number">
+
+
+
+<div class="address-box">
+
+
+<div class="address-title">
+
+📍 Delivery Address
+
+</div>
+
+
+
+<textarea 
+placeholder="Enter your complete delivery address..."></textarea>
+
+
+
+<div class="address-footer">
+
+🏠 Home Delivery &nbsp; | &nbsp; 🚚 Fast Delivery
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<div class="bill-info">
+
+
+
+<div>
+
+📦 Product Added
+
+</div>
+
+
+
+<div>
+
+💰 Amount Calculation
+
+</div>
+
+
+
+<div>
+
+🔒 Secure Checkout
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<button class="action-btn" onclick="goPayment()">
+
+Continue To Payment 💳
+
+</button>
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+function goPayment(){
+
+
+document.body.classList.add("fade");
+
+
+setTimeout(()=>{
+
+
+window.location="payment.html";
+
+
+},500);
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
